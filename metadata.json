@@ -1,0 +1,6 @@
+{
+  "name": "Sucoi — Mental Wellness Companion",
+  "description": "A serene mental wellness companion to talk with an empathetic AI, track your daily mood, and grow a living tree by completing weekly goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
